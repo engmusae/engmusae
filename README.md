@@ -14,6 +14,8 @@ SSAFY 16기에서 **Python 백엔드와 AI 서비스 개발**을 공부하고 �
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
@@ -22,6 +24,7 @@ SSAFY 16기에서 **Python 백엔드와 AI 서비스 개발**을 공부하고 �
 | 프로젝트 | 내용 | 기술 |
 |---|---|---|
 | [**맛집 플래너 (Agent)**](https://github.com/engmusae/restaurant-planner) | 출발지·도착 기한·이동 시간·택시비 조건에 맞는 식당만 근거와 함께 추천. 후보가 없으면 조건을 바꿔 최대 3회 재계획하고, 고른 식당을 식사 계획으로 저장·관리 | LangGraph, FastAPI, LLM, 카카오·기상청 API |
+| [**산리오 캐릭터 RAG 도감 챗봇**](https://github.com/engmusae/sanrio-character-rag) | 질문마다 위키백과 문서를 수집·선별해 벡터 DB에 색인하고, 근거 문서만으로 답하며 실제 인용한 출처를 링크로 표시. 소울메이트 매칭·사실 판정기 기능 | LangGraph, RAG, ChromaDB, Streamlit, LLM |
 | [**AI 도서 추천 · 표지 생성**](https://github.com/engmusae/pjt_07) | 취향 기반 도서 추천, 표지 이미지 생성과 분석. Guardrail로 부적절한 요청 차단, 요청 유형 자동 분류 | Django, FastAPI, LLM, 이미지 생성 |
 | [**댓글 증강 시스템**](https://github.com/engmusae/pjt_05) | 토스증권 커뮤니티 댓글을 실시간 크롤링하고 LLM으로 정제·증강 | Django, Selenium, LLM |
 | [**ThRead 인증 · 도서 CRUD**](https://github.com/engmusae/pjt_04) | 커스텀 User 모델 기반 회원가입·로그인·회원정보 수정과 도서 CRUD | Django |
