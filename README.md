@@ -25,11 +25,11 @@ SSAFY 16기에서 **Python 백엔드와 AI 서비스 개발**을 공부하고 �
 |---|---|---|
 | [**맛집 플래너 (Agent)**](https://github.com/engmusae/restaurant-planner) | 출발지·도착 기한·이동 시간·택시비 조건에 맞는 식당만 근거와 함께 추천. 후보가 없으면 조건을 바꿔 최대 3회 재계획하고, 고른 식당을 식사 계획으로 저장·관리 | LangGraph, FastAPI, LLM, 카카오·기상청 API |
 | [**산리오 캐릭터 RAG 도감 챗봇**](https://github.com/engmusae/sanrio-character-rag) | 질문마다 위키백과 문서를 수집·선별해 벡터 DB에 색인하고, 근거 문서만으로 답하며 실제 인용한 출처를 링크로 표시. 소울메이트 매칭·사실 판정기 기능 | LangGraph, RAG, ChromaDB, Streamlit, LLM |
-| [**AI 도서 추천 · 표지 생성**](https://github.com/engmusae/pjt_07) | 취향 기반 도서 추천, 표지 이미지 생성과 분석. Guardrail로 부적절한 요청 차단, 요청 유형 자동 분류 | Django, FastAPI, LLM, 이미지 생성 |
-| [**댓글 증강 시스템**](https://github.com/engmusae/pjt_05) | 토스증권 커뮤니티 댓글을 실시간 크롤링하고 LLM으로 정제·증강 | Django, Selenium, LLM |
-| [**ThRead 인증 · 도서 CRUD**](https://github.com/engmusae/pjt_04) | 커스텀 User 모델 기반 회원가입·로그인·회원정보 수정과 도서 CRUD | Django |
-| [**ThRead 반응형 메인 페이지**](https://github.com/engmusae/pjt_03) | 섹션별 컴포넌트를 반응형으로 구현하고 하나의 메인 페이지로 결합 | HTML, CSS, Bootstrap |
-| [**도서 데이터 수집 · TTS**](https://github.com/engmusae/pjt_02) | 알라딘 Open API로 도서 데이터를 수집·가공하고 소개글을 음성으로 변환 | Python, requests, gTTS |
+| [**AI 도서 추천 · 표지 생성**](https://github.com/engmusae/ai-book-recommender) | 취향 기반 도서 추천, 표지 이미지 생성과 분석. Guardrail로 부적절한 요청 차단, 요청 유형 자동 분류 | Django, FastAPI, LLM, 이미지 생성 |
+| [**댓글 증강 시스템**](https://github.com/engmusae/stock-comment-augmenter) | 토스증권 커뮤니티 댓글을 실시간 크롤링하고 LLM으로 정제·증강 | Django, Selenium, LLM |
+| [**ThRead 인증 · 도서 CRUD**](https://github.com/engmusae/thread-django-auth) | 커스텀 User 모델 기반 회원가입·로그인·회원정보 수정과 도서 CRUD | Django |
+| [**ThRead 반응형 메인 페이지**](https://github.com/engmusae/thread-responsive-web) | 섹션별 컴포넌트를 반응형으로 구현하고 하나의 메인 페이지로 결합 | HTML, CSS, Bootstrap |
+| [**도서 데이터 수집 · TTS**](https://github.com/engmusae/aladin-book-tts) | 알라딘 Open API로 도서 데이터를 수집·가공하고 소개글을 음성으로 변환 | Python, requests, gTTS |
 | [**도서 데이터 분석**](https://github.com/engmusae/aladin-book-data-analysis) | 알라딘 도서 JSON을 파싱해 출판사·카테고리별로 집계 | Python |
 
 ## 📫 Contact
