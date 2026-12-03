@@ -46,20 +46,6 @@ SSAFY 과정 프로젝트와 개인 사이드 프로젝트가 함께 있습니�
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-## 일하는 방식
-
-**문제를 숫자로 정의합니다**<br>
-설문, 인터뷰, 페르소나, 5Whys로 사용자 문제를 좁힙니다.<br>
-HYLO에서는 "알림은 보지만 참여하지 않는" 학생 74.4%를 찾았습니다.
-
-**AI의 역할을 나눠서 설계합니다**<br>
-커리어WON케어에서 AI는 상황 진단과 업무 정리를 맡았습니다.<br>
-계산은 규칙 엔진이, 거래 실행은 고객 승인이 맡도록 했습니다.
-
-**검증한 뒤 전달합니다**<br>
-Figma 프로토타입과 검증 지표로 아이디어를 확인합니다.<br>
-알고리즘랩스에서는 기업 AI 교육 과정 10개 이상을 운영했습니다.
-
 ## 🏆 수상
 
 | 연도 | 대회 | 결과 |
